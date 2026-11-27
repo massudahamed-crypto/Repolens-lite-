@@ -1,0 +1,35 @@
+[
+  {
+    "bug": "Session cookies are not cleared on logout when using requests.Session",
+    "expected_file": "src/requests/cookies.py"
+  },
+  {
+    "bug": "Session does not properly handle cookie expiration from response headers",
+    "expected_file": "src/requests/sessions.py"
+  },
+  {
+    "bug": "Redirect handling loses custom headers between hops",
+    "expected_file": "src/requests/sessions.py"
+  },
+  {
+    "bug": "Timeout parameter is ignored for streaming responses",
+    "expected_file": "src/requests/adapters.py"
+  },
+  {
+    "bug": "Proxy authentication fails with certain proxy URL formats",
+    "expected_file": "src/requests/adapters.py"
+  },
+  {
+    "bug": "Not capitalizing a header name properly causes the header not to be set",
+    "expected_file": "src/requests/models.py"
+  },
+  {
+    "bug":"Streaming download does not release connection on early abort",
+    "expected_file":"src/requests/models.py"
+  },
+  {
+    "bug": "Custom HTTPAdapter with max_retries=n does not apply retries to connection and read errors as documented",
+    "expected_file": "src/requests/adapters.py"
+  }
+
+]
